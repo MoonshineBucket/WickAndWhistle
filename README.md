@@ -52,3 +52,17 @@ ctest --test-dir build -C Release --output-on-failure
 - Спрайты и анимация: `src/actors.cpp`. Сцены и интерфейс: `src/scene.cpp`. Генерация: `src/route.cpp`. Физика: `src/game.cpp`. Слот: `src/save.cpp` и `src/main.cpp`.
 
 [Лицензия GLFW](third_party/glfw-3.4/LICENSE.md). В репозиторий не входят сборки, личные сохранения, настройки IDE, рабочие журналы или ресурсы персональных изданий.
+
+## Превью игры
+
+<img width="800" height="448" alt="Title" src="https://github.com/user-attachments/assets/224484b3-d819-4fd3-92c3-1ff58757599b" />
+
+<img width="800" height="448" alt="Cast" src="https://github.com/user-attachments/assets/b3d026a2-9c68-4829-b742-736180912f5a" />
+
+<img width="800" height="448" alt="HUD" src="https://github.com/user-attachments/assets/cd3fd6a7-3eb0-4055-b099-6f2ee44f8562" />
+
+<img width="800" height="448" alt="Arena" src="https://github.com/user-attachments/assets/b7821592-91fa-485f-875d-e9b17fb4b04f" />
+
+## Gameplay
+
+https://github.com/user-attachments/assets/1698e3c1-7107-47da-ae9c-e7e37aceff40
