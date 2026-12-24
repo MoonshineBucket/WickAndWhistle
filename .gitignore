@@ -1,0 +1,67 @@
+# IDE, local run configurations and user-specific paths
+/.idea/
+/.vs/
+**/.vs/
+*.user
+*.suo
+*.userprefs
+CMakeUserPresets.json
+compile_commands.json
+
+# Build directories, CMake caches and release packages (keep CMakeLists.txt and vendored CMake scripts)
+/build/
+/dist/
+/out/
+/cmake-build-*/
+/.cache/
+/CMakeFiles/
+/Testing/
+/CMakeCache.txt
+/cmake_install.cmake
+/CTestTestfile.cmake
+/Makefile
+/build.ninja
+/.ninja_deps
+/.ninja_log
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.o
+*.a
+*.lib
+*.zip
+*.7z
+*.tar.gz
+
+# Runtime progress, captured frames, recordings and test logs (release files are distributed separately)
+*.sav
+*.sav.tmp*
+*.log
+*.ppm
+*.rgb
+*.pcm
+*.mp4
+/docs/checks.txt
+/docs/*-route.txt
+/docs/*-smoke.txt
+
+# Local-only resources from the two personalized editions, not assets of the original game
+/src/athlete_pixels.hpp
+/src/rival_pixels.hpp
+/src/avatars.cpp
+/resources/medkit.ico
+/private/
+/reference-photos/
+/original-photos/
+/screenshots/
+/captures/
+
+# OS / tooling debris
+.DS_Store
+Thumbs.db
+Desktop.ini
+__pycache__/
+*.pyc
+*.restore-stage
